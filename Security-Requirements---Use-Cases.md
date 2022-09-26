@@ -1,7 +1,8 @@
 # Security Requirements
 [Return to Wiki Home](https://github.com/JCKelley-CYBR/CYBR-8420-SoftwareAssurance/wiki)
 
-## Use Cases
+## Use Cases:
+[Security Requirements Document](https://github.com/JCKelley-CYBR/CYBR-8420-SoftwareAssurance/edit/main/SecurityRequirements.md)
 - Use Case 1: [Use Credentials](https://github.com/JCKelley-CYBR/CYBR-8420-SoftwareAssurance/blob/main/UseCase/Credentials)
 - Use Case 2: [Sharing Credentials](https://github.com/JCKelley-CYBR/CYBR-8420-SoftwareAssurance/tree/main/UseCase)
 - Use Case 3: [Generate Credentials](https://github.com/JCKelley-CYBR/CYBR-8420-SoftwareAssurance/tree/main/UseCase/PasswordGeneration)
